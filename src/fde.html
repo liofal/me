@@ -13,369 +13,254 @@
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://me.liofal.net/fde.html">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/717272">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-B4BSQ21L34"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-B4BSQ21L34');
   </script>
-  <style>
-    :root {
-      --accent: #0a84ff;
-      --bg: #ffffff;
-      --text: #212121;
-      --muted: #757575;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      padding: 0 1rem;
-      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-      font-size: 16.5px;
-      line-height: 1.65;
-      color: var(--text);
-      background: linear-gradient(to bottom, #f8f9fa, #ffffff);
-      min-height: 100vh;
-    }
-
-    main {
-      max-width: 900px;
-      margin: 3rem auto;
-      background: #ffffff;
-      padding: 2.5rem 3.5rem;
-      border-radius: 1.25rem;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.05);
-    }
-
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 1.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .profile-pic {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      object-fit: cover;
-      background: #ececec;
-    }
-
-    h1 {
-      font-size: 2.2rem;
-      margin: 0;
-    }
-
-    h2 {
-      font-size: 1.3rem;
-      color: var(--accent);
-      margin: 2.75rem 0 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    h3 {
-      margin: 0.35rem 0 0 0;
-      font-size: 1.05rem;
-      font-weight: 400;
-      color: var(--muted);
-    }
-
-    ul {
-      padding-left: 1.2rem;
-      margin-top: 0.4rem;
-    }
-
-    li {
-      margin-bottom: 0.3rem;
-    }
-
-    .contact {
-      margin-top: 0.75rem;
-      font-size: 0.95rem;
-    }
-
-    .contact a {
-      color: var(--text);
-      text-decoration: none;
-      transition: text-decoration 0.2s ease-in-out;
-    }
-
-    section a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .contact a:hover, section a:hover {
-      text-decoration: underline;
-    }
-
-    .contact span:not(:last-child)::after {
-      content: " • ";
-      color: var(--muted);
-    }
-
-    .role {
-      font-weight: 600;
-      margin-bottom: 0.15rem;
-    }
-
-    .timeplace {
-      font-style: italic;
-      color: var(--muted);
-      margin-top: 0;
-      margin-bottom: 0.35rem;
-    }
-
-    .job-entry {
-      margin-bottom: 1.5rem;
-    }
-
-    hr {
-      border: 0;
-      height: 1px;
-      background: #e2e2e2;
-      margin: 2rem 0;
-    }
-
-    @media (max-width: 600px) {
-      main {
-        padding: 1.5rem 1.5rem 2rem;
-      }
-
-      .profile-pic {
-        width: 90px;
-        height: 90px;
-      }
-    }
-
-    @media print {
-      @page {
-        margin: 12mm 14mm;
-      }
-
-      body {
-        background: #ffffff;
-        padding: 0;
-        font-size: 10.5pt;
-        line-height: 1.45;
-        min-height: auto;
-      }
-
-      main {
-        max-width: none;
-        margin: 0;
-        padding: 0;
-        border-radius: 0;
-        box-shadow: none;
-      }
-
-      header {
-        margin-bottom: 0.5rem;
-        gap: 1rem;
-      }
-
-      .profile-pic {
-        width: 72px;
-        height: 72px;
-      }
-
-      h1 {
-        font-size: 1.75rem;
-      }
-
-      h2 {
-        font-size: 1.05rem;
-        margin: 1.15rem 0 0.4rem;
-        break-after: avoid;
-        page-break-after: avoid;
-      }
-
-      h3 {
-        font-size: 0.95rem;
-      }
-
-      .contact {
-        margin-top: 0.35rem;
-        font-size: 0.88rem;
-      }
-
-      .job-entry {
-        margin-bottom: 0.75rem;
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-
-      p, ul {
-        margin-top: 0.25rem;
-        margin-bottom: 0.35rem;
-      }
-
-      li {
-        margin-bottom: 0.15rem;
-      }
-
-      a, .contact a, section a {
-        color: var(--text);
-        text-decoration: none;
-      }
-
-      hr {
-        margin: 0.85rem 0;
-      }
-    }
-  </style>
 </head>
 <body>
-  <main>
-    <header>
-      <img src="https://avatars.githubusercontent.com/u/717272" alt="Lionel Falise profile photo" class="profile-pic">
-      <div>
+  <div class="toolbar no-print">
+    <button class="print-btn" type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <div class="sheet">
+    <aside>
+      <div class="avatar-wrap">
+        <img src="https://avatars.githubusercontent.com/u/717272" alt="Lionel Falise profile photo" class="profile-pic">
+      </div>
+
+      <div class="side-section" style="margin-top:0;">
+        <h3 class="side-title">Contact</h3>
+        <ul class="contact-list">
+          <li>1410 Waterloo, Belgium</li>
+          <li><a href="https://me.liofal.net/fde.html" target="_blank" rel="noopener">me.liofal.net/fde.html</a></li>
+          <li><a href="mailto:liofal@gmail.com">liofal@gmail.com</a></li>
+          <li><a href="https://x.com/liofal">@liofal</a></li>
+          <li><a href="https://github.com/liofal" target="_blank" rel="noopener">github.com/liofal</a></li>
+        </ul>
+      </div>
+
+      <div class="side-section">
+        <h3 class="side-title">Core Capabilities</h3>
+
+        <div class="cap-group">
+          <p class="cap-group-title">Forward-Deployed Delivery</p>
+          <div class="pills">
+            <span class="pill">C-level Discovery</span>
+            <span class="pill">0-to-1 Prototyping</span>
+            <span class="pill">Production Hardening</span>
+            <span class="pill">AI Rollout &amp; Enablement</span>
+          </div>
+        </div>
+
+        <div class="cap-group">
+          <p class="cap-group-title">Corporate Software Factory &amp; AIOS</p>
+          <div class="pills">
+            <span class="pill">Agentic Workflows</span>
+            <span class="pill">Reusable Agent Blocks</span>
+            <span class="pill">MCP &amp; Tool Integrations</span>
+            <span class="pill">Structured-Data Pipelines</span>
+            <span class="pill">LLM Routing &amp; Governance</span>
+          </div>
+        </div>
+
+        <div class="cap-group">
+          <p class="cap-group-title">Applied AI &amp; LLM Stack</p>
+          <div class="pills">
+            <span class="pill">Ollama</span>
+            <span class="pill">LiteLLM</span>
+            <span class="pill">Mistral</span>
+            <span class="pill">LangChain</span>
+            <span class="pill">Agentic RAG</span>
+            <span class="pill">Vector DBs</span>
+            <span class="pill">Document Extraction</span>
+          </div>
+        </div>
+
+        <div class="cap-group">
+          <p class="cap-group-title">Cloud, Platform &amp; GitOps</p>
+          <div class="pills">
+            <span class="pill">AWS (EKS, S3, SQS, RDS)</span>
+            <span class="pill">Kubernetes / k3s</span>
+            <span class="pill">Docker</span>
+            <span class="pill">FluxCD</span>
+            <span class="pill">Renovate</span>
+            <span class="pill">Terraform</span>
+            <span class="pill">Ansible</span>
+            <span class="pill">CI/CD</span>
+          </div>
+        </div>
+
+        <div class="cap-group">
+          <p class="cap-group-title">Languages &amp; Full-Stack</p>
+          <div class="pills">
+            <span class="pill">Rust (Axum, Leptos, SQLx)</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Python</span>
+            <span class="pill">TypeScript / Node.js</span>
+            <span class="pill">Java / Spring Boot</span>
+            <span class="pill">Angular</span>
+          </div>
+        </div>
+
+        <div class="cap-group">
+          <p class="cap-group-title">Integration &amp; Security</p>
+          <div class="pills">
+            <span class="pill">API-first</span>
+            <span class="pill">Event-driven</span>
+            <span class="pill">Axway API Gateway</span>
+            <span class="pill">IAM / OAuth2 (SAML, OIDC)</span>
+            <span class="pill">Secure SDLC</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-section">
+        <h3 class="side-title">Education</h3>
+        <p class="side-p"><strong>Bachelor of Information Technology (Honours)</strong><br>Haute École Supérieure Informatique, Tournai, Belgium<br>1998 – 2001</p>
+      </div>
+
+      <div class="side-section">
+        <h3 class="side-title">Languages</h3>
+        <p class="side-p">French – Native<br>English – Fluent<br>Dutch – Intermediate<br>Japanese – Basic</p>
+      </div>
+
+      <div class="side-section">
+        <h3 class="side-title">Speaking &amp; Credentials</h3>
+        <ul class="side-list">
+          <li>Speaker at technology meet-up in Colombo – <a href="https://youtu.be/knhp7jD1Ma4?t=1h12m21s" target="_blank" rel="noopener">YouTube</a></li>
+          <li>People &amp; stakeholder leadership training (Insights Discovery, structured feedback, high-stakes conversations)</li>
+          <li>PADI Advanced Open-Water Diver (Enriched Air &amp; Deep Dive)</li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main-col">
+      <header>
         <h1>Lionel Falise</h1>
-        <h3>Forward Deployed Engineer • Applied AI, Corporate Software Factory &amp; AIOS</h3>
-        <div class="contact">
-          <span>1410 Waterloo, Belgium</span>
+        <p class="subtitle">Forward Deployed Engineer • Applied AI, Corporate Software Factory &amp; AIOS</p>
+      </header>
+
+      <section>
+        <h2>Profile Summary</h2>
+        <p class="summary">Hands-on technology builder and architect with 20+ years turning ambiguous, high-stakes enterprise challenges into resilient production software. Specialised in building <strong>Corporate Software Factories</strong> and <strong>AI Operating Systems (AIOS)</strong> — embedding directly with C-level sponsors, domain experts, and engineering teams to take applied AI initiatives from rapid 0-to-1 prototypes (agentic document extraction, Agentic RAG, MCP/tool integrations) into governed, cloud-native production platforms.</p>
+      </section>
+
+      <section>
+        <h2>Professional Experience</h2>
+
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">Head of ICT Technology &amp; Innovation – bpost • Speos</p>
+            <span class="date">Feb 2023 – Present</span>
+          </div>
+          <p class="place">Brussels, Belgium</p>
+          <ul>
+            <li>Partnered with C-level stakeholders to define and execute the 3-year technology &amp; AI roadmap, translating business priorities into production platforms.</li>
+            <li>Built a <strong>Corporate Software Factory &amp; AIOS</strong> foundation: standardised GitOps delivery (FluxCD, Renovate, commitlint, semver), reusable agentic building blocks, and enterprise AI rollout &amp; enablement programs.</li>
+            <li>Built and led a 10-person cross-functional team delivering a cloud-native CCM/CXM and workflow-orchestration platform on AWS (EKS, S3, SQS, RDS).</li>
+            <li>Shipped applied AI streams from 0-to-1 prototypes toward production: agentic unstructured-document parsing (LangChain), Agentic RAG conversational assistants, MCP/tool integrations, and self-hosted LLM gateways (Ollama, LiteLLM, Mistral).</li>
+            <li>Led partner scouting and hands-on technical due-diligence for strategic ventures and external integrations.</li>
+          </ul>
         </div>
-        <div class="contact">
-          <span><a href="https://me.liofal.net/fde.html" target="_blank" rel="noopener">https://me.liofal.net/fde.html</a></span>
-          <span><a href="mailto:liofal@gmail.com">liofal@gmail.com</a></span>
-          <span><a href="https://x.com/liofal">@liofal</a></span>
-          <span><a href="https://github.com/liofal" target="_blank" rel="noopener">github.com/liofal</a></span>
+
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">Enterprise Solution Lead Architect – bpost • Speos</p>
+            <span class="date">Jul 2017 – Feb 2023</span>
+          </div>
+          <p class="place">Brussels, Belgium</p>
+          <ul>
+            <li>Embedded across business and engineering teams to architect and deliver an omni-channel communication platform integrating national e-delivery ecosystems (Doccle, Mercurius, eBox DS/DSP).</li>
+            <li>Led a 10-engineer mixed on-/off-shore team and modernised delivery end-to-end with containerised workloads (Docker Swarm), CI/CD automation, and full observability.</li>
+            <li>Spearheaded enterprise adoption of Axway API Gateway, strengthening security posture and scaling external B2B API throughput.</li>
+          </ul>
         </div>
-      </div>
-    </header>
 
-    <section>
-      <h2>Profile Summary</h2>
-      <p>Hands-on technology builder and architect with 20+ years turning ambiguous, high-stakes enterprise challenges into resilient production software. Specialised in building <strong>Corporate Software Factories</strong> and <strong>AI Operating Systems (AIOS)</strong> — embedding directly with C-level sponsors, domain experts, and engineering teams to take applied AI initiatives from rapid 0-to-1 prototypes (agentic document extraction, Agentic RAG, MCP/tool integrations) into governed, cloud-native production platforms.</p>
-    </section>
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">Enterprise Solution Domain Architect – bpost • Speos</p>
+            <span class="date">Jul 2015 – Jul 2017</span>
+          </div>
+          <p class="place">Brussels, Belgium</p>
+          <ul>
+            <li>Architected and delivered an international B2B customer self-service portal (Angular + Spring Boot) with federated OAuth2 SSO (SAML + OIDC).</li>
+          </ul>
+        </div>
 
-    <section>
-      <h2>Core Capabilities</h2>
-      <ul>
-        <li><strong>Forward-Deployed Delivery:</strong> C-level &amp; customer discovery, rapid 0-to-1 prototyping, production hardening, enterprise AI rollout &amp; hands-on enablement</li>
-        <li><strong>Corporate Software Factory &amp; AIOS:</strong> Agentic software delivery workflows, reusable AI agent building blocks, MCP &amp; tool integrations, structured-data pipelines, LLM routing &amp; governance</li>
-        <li><strong>Applied AI &amp; LLM Stack:</strong> Self-hosted &amp; frontier LLMs (Ollama, LiteLLM, Mistral), LangChain agents, Agentic RAG, vector databases, unstructured-document extraction</li>
-        <li><strong>Cloud, Platform &amp; GitOps:</strong> AWS (EKS, S3, SQS, RDS), Kubernetes/k3s, Docker, FluxCD GitOps, Renovate, Terraform, Ansible, CI/CD</li>
-        <li><strong>Languages &amp; Full-Stack Engineering:</strong> Rust (Axum, Leptos, SQLx, PostgreSQL), Python, TypeScript/Node.js, Java (Spring Boot), Angular</li>
-        <li><strong>Enterprise Integration &amp; Security:</strong> API-first &amp; event-driven architecture, Axway API Gateway, IAM/OAuth2 (SAML/OIDC), Secure SDLC</li>
-      </ul>
-    </section>
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">Software Architect (Automotive Innovation) – Inergy Automotive (Solvay) • NSI</p>
+            <span class="date">Apr 2012 – Jun 2015</span>
+          </div>
+          <p class="place">Brussels, Belgium</p>
+          <ul>
+            <li>Embedded with automotive R&amp;D engineers to design and deliver a simulation-orchestration portal (Java, Vaadin, IBM WebSphere), substantially reducing physical prototyping cycles and costs.</li>
+          </ul>
+        </div>
 
-    <section>
-      <h2>Professional Experience</h2>
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">IT Consultant, R&amp;D – bpost • Speos</p>
+            <span class="date">Feb 2006 – Apr 2012</span>
+          </div>
+          <p class="place">Brussels, Belgium</p>
+          <ul>
+            <li>Engineered a reusable modular portal framework with SSO (JBoss Seam, JSF, GWT) to accelerate customer application delivery.</li>
+            <li>Delivered SOAP-based e-document services adopted by 20+ enterprise clients and partnered on infrastructure sizing, monitoring, and production rollouts.</li>
+          </ul>
+        </div>
 
-      <div class="job-entry">
-        <p class="role">Head of ICT Technology &amp; Innovation – bpost • Speos</p>
-        <p class="timeplace">Brussels, Belgium | Feb 2023 – Present</p>
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">Analyst / Developer – Evadix • Casterman Printing</p>
+            <span class="date">Jul 2001 – Jan 2006</span>
+          </div>
+          <p class="place">Tournai, Belgium</p>
+          <ul>
+            <li>Engineered an in-house ERP covering end-to-end order-to-cash workflows (Java Swing + Servlets), plus a multi-tenant CMS for a major Belgian insurer and e-commerce platforms.</li>
+          </ul>
+        </div>
+
+        <div class="job-entry">
+          <div class="job-top">
+            <p class="role">End-of-Study Internship – Evadix.NET</p>
+            <span class="date">Jan 2001 – Jun 2001</span>
+          </div>
+          <p class="place">Tournai, Belgium</p>
+          <ul>
+            <li>Designed and implemented a Java XML parser and asynchronous synchronisation engine integrating production, stock, and accounting ERP modules.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Independent Engineering &amp; Open Source</h2>
         <ul>
-          <li>Partnered with C-level stakeholders to define and execute the 3-year technology &amp; AI roadmap, translating business priorities into production platforms.</li>
-          <li>Built a <strong>Corporate Software Factory &amp; AIOS</strong> foundation: standardised GitOps delivery (FluxCD, Renovate, commitlint, semver), reusable agentic building blocks, and enterprise AI rollout &amp; enablement programs.</li>
-          <li>Built and led a 10-person cross-functional team delivering a cloud-native CCM/CXM and workflow-orchestration platform on AWS (EKS, S3, SQS, RDS).</li>
-          <li>Shipped applied AI streams from 0-to-1 prototypes toward production: agentic unstructured-document parsing (LangChain), Agentic RAG conversational assistants, MCP/tool integrations, and self-hosted LLM gateways (Ollama, LiteLLM, Mistral).</li>
-          <li>Led partner scouting and hands-on technical due-diligence for strategic ventures and external integrations.</li>
+          <li><strong>Hands-on AIOS &amp; Systems Lab:</strong> Operates a GitOps-managed Kubernetes (k3s + FluxCD) homelab automated with Terraform and Ansible, hosting local LLMs and building production-grade full-stack applications in Rust (Axum, Leptos, SQLx, PostgreSQL) with agentic coding workflows.</li>
+          <li><strong>Open Source:</strong> Maintainer &amp; contributor to public repositories – <a href="https://github.com/liofal" target="_blank" rel="noopener">github.com/liofal</a></li>
         </ul>
-      </div>
+      </section>
 
-      <div class="job-entry">
-        <p class="role">Enterprise Solution Lead Architect – bpost • Speos</p>
-        <p class="timeplace">Brussels, Belgium | Jul 2017 – Feb 2023</p>
+      <section>
+        <h2>Interests</h2>
         <ul>
-          <li>Embedded across business and engineering teams to architect and deliver an omni-channel communication platform integrating national e-delivery ecosystems (Doccle, Mercurius, eBox DS/DSP).</li>
-          <li>Led a 10-engineer mixed on-/off-shore team and modernised delivery end-to-end with containerised workloads (Docker Swarm), CI/CD automation, and full observability.</li>
-          <li>Spearheaded enterprise adoption of Axway API Gateway, strengthening security posture and scaling external B2B API throughput.</li>
+          <li><strong>AI &amp; Automation:</strong> Building agentic tools, local LLM workflows, and personal software factories.</li>
+          <li><strong>Endurance Sports:</strong> Running, cycling.</li>
+          <li><strong>Travel &amp; Diving:</strong> Favourite dives – Thailand, Tahiti; favourite destinations – Tokyo, Moorea, California.</li>
         </ul>
-      </div>
+      </section>
 
-      <div class="job-entry">
-        <p class="role">Enterprise Solution Domain Architect – bpost • Speos</p>
-        <p class="timeplace">Brussels, Belgium | Jul 2015 – Jul 2017</p>
-        <ul>
-          <li>Architected and delivered an international B2B customer self-service portal (Angular + Spring Boot) with federated OAuth2 SSO (SAML + OIDC).</li>
-        </ul>
-      </div>
-
-      <div class="job-entry">
-        <p class="role">Software Architect (Automotive Innovation) – Inergy Automotive (Solvay) • NSI</p>
-        <p class="timeplace">Brussels, Belgium | Apr 2012 – Jun 2015</p>
-        <ul>
-          <li>Embedded with automotive R&amp;D engineers to design and deliver a simulation-orchestration portal (Java, Vaadin, IBM WebSphere), substantially reducing physical prototyping cycles and costs.</li>
-        </ul>
-      </div>
-
-      <div class="job-entry">
-        <p class="role">IT Consultant, R&amp;D – bpost • Speos</p>
-        <p class="timeplace">Brussels, Belgium | Feb 2006 – Apr 2012</p>
-        <ul>
-          <li>Engineered a reusable modular portal framework with SSO (JBoss Seam, JSF, GWT) to accelerate customer application delivery.</li>
-          <li>Delivered SOAP-based e-document services adopted by 20+ enterprise clients and partnered on infrastructure sizing, monitoring, and production rollouts.</li>
-        </ul>
-      </div>
-
-      <div class="job-entry">
-        <p class="role">Analyst / Developer – Evadix • Casterman Printing</p>
-        <p class="timeplace">Tournai, Belgium | Jul 2001 – Jan 2006</p>
-        <ul>
-          <li>Engineered an in-house ERP covering end-to-end order-to-cash workflows (Java Swing + Servlets), plus a multi-tenant CMS for a major Belgian insurer and e-commerce platforms.</li>
-        </ul>
-      </div>
-
-      <div class="job-entry">
-        <p class="role">End-of-Study Internship – Evadix.NET</p>
-        <p class="timeplace">Tournai, Belgium | Jan 2001 – Jun 2001</p>
-        <ul>
-          <li>Designed and implemented a Java XML parser and asynchronous synchronisation engine integrating production, stock, and accounting ERP modules.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Independent Engineering &amp; Open Source</h2>
-      <ul>
-        <li><strong>Hands-on AIOS &amp; Systems Lab:</strong> Operates a GitOps-managed Kubernetes (k3s + FluxCD) homelab automated with Terraform and Ansible, hosting local LLMs and building production-grade full-stack applications in Rust (Axum, Leptos, SQLx, PostgreSQL) with agentic coding workflows.</li>
-        <li><strong>Open Source:</strong> Maintainer &amp; contributor to public repositories – <a href="https://github.com/liofal" target="_blank" rel="noopener">github.com/liofal</a></li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Education</h2>
-      <p><strong>Bachelor of Information Technology (Honours)</strong> – Haute École Supérieure Informatique, Tournai, Belgium | 1998 – 2001</p>
-    </section>
-
-    <section>
-      <h2>Speaking, Training &amp; Credentials</h2>
-      <ul>
-        <li>Speaker at technology meet-up in Colombo – <a href="https://youtu.be/knhp7jD1Ma4?t=1h12m21s" target="_blank" rel="noopener">YouTube recording</a></li>
-        <li>People &amp; stakeholder leadership training (Insights Discovery, structured feedback, high-stakes conversations)</li>
-        <li>PADI Advanced Open-Water Diver (Enriched Air &amp; Deep Dive)</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Languages</h2>
-      <p>French – Native | English – Fluent | Dutch – Intermediate | Japanese – Basic</p>
-    </section>
-
-    <section>
-      <h2>Interests</h2>
-      <ul>
-        <li><strong>AI &amp; Automation:</strong> Building agentic tools, local LLM workflows, and personal software factories.</li>
-        <li><strong>Endurance Sports:</strong> Running, cycling.</li>
-        <li><strong>Travel &amp; Diving:</strong> Favourite dives – Thailand, Tahiti; favourite destinations – Tokyo, Moorea, California.</li>
-      </ul>
-    </section>
-
-    <hr>
-    <p style="font-size:0.85rem; color:var(--muted);">Full address and birth date available on request.</p>
-  </main>
+      <footer>Full address and birth date available on request.</footer>
+    </main>
+  </div>
 </body>
 </html>
